@@ -12,6 +12,6 @@ A Python tool to retrieve phone number information such as country, carrier, tim
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/PhoneInfoFinder.git
+git clone https://github.com/hackwithkartik10/Kartik---PhoneInfoFinder.git
 cd PhoneInfoFinder
 pip install phonenumbers
