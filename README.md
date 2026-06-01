@@ -15,3 +15,12 @@ A Python tool to retrieve phone number information such as country, carrier, tim
 git clone https://github.com/hackwithkartik10/Kartik---PhoneInfoFinder.git
 cd PhoneInfoFinder
 pip install phonenumbers
+, than use the Tool 
+
+## Usage
+python3 tool.py
+
+## Structure :
+Enter Your Phone Number with country code :+91 1234567890
+Output : India
+SIM : Airtel
